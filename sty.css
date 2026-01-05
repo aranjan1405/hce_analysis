@@ -1,0 +1,165 @@
+/* ==============================
+   GLOBAL TYPOGRAPHY
+   ============================== */
+
+body {
+  font-family: "Source Serif Pro", "Georgia", serif;
+  font-size: 17px;
+  line-height: 1.7;
+  color: #2e2e2e;
+  background-color: #ffffff;
+}
+
+/* ==============================
+   HEADINGS
+   ============================== */
+
+h1, h2, h3, h4 {
+  font-family: "Source Sans Pro", "Helvetica", sans-serif;
+  font-weight: 600;
+  color: #1f3d2b;
+}
+
+h1 {
+  font-size: 2.1em;
+  border-bottom: 2px solid #e6e6e6;
+  padding-bottom: 0.3em;
+}
+
+h2 {
+  font-size: 1.6em;
+  margin-top: 2em;
+  border-left: 5px solid #8aa399;
+  padding-left: 0.6em;
+}
+
+h3 {
+  font-size: 1.25em;
+  margin-top: 1.4em;
+  color: #355f4b;
+}
+
+/* ==============================
+   PARAGRAPHS & LISTS
+   ============================== */
+
+p {
+  margin-bottom: 1em;
+}
+
+ul, ol {
+  margin-left: 1.4em;
+}
+
+/* ==============================
+   CODE BLOCKS
+   ============================== */
+
+pre {
+  background-color: #f7f9f8;
+  border-left: 5px solid #8aa399;
+  padding: 1em;
+  font-size: 0.9em;
+}
+
+code {
+  color: #3b5d50;
+  background-color: #eef3f1;
+  padding: 0.15em 0.3em;
+  border-radius: 3px;
+}
+
+/* ==============================
+   FIGURES
+   ============================== */
+
+.figure {
+  margin-top: 1.5em;
+  margin-bottom: 1.5em;
+  text-align: center;
+}
+
+figcaption {
+  font-size: 0.9em;
+  color: #555555;
+  margin-top: 0.5em;
+}
+
+/* ==============================
+   TABLES
+   ============================== */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1em;
+  margin-bottom: 1.5em;
+  font-size: 0.95em;
+}
+
+th {
+  background-color: #edf3ef;
+  color: #1f3d2b;
+  text-align: left;
+  padding: 8px;
+}
+
+td {
+  padding: 8px;
+  border-bottom: 1px solid #dddddd;
+}
+
+/* ==============================
+   BLOCKQUOTES (INTERPRETATIONS)
+   ============================== */
+
+blockquote {
+  background-color: #f3f7f5;
+  border-left: 5px solid #8aa399;
+  padding: 0.8em 1em;
+  font-style: italic;
+  color: #444444;
+}
+
+/* ==============================
+   TOC
+   ============================== */
+
+
+
+#TOC a {
+  color: #355f4b;
+}
+
+/* ==============================
+   PAGE WIDTH
+   ============================== */
+
+main {
+  max-width: 900px;
+  margin: auto;
+}
+
+/* Main content column */
+main {
+  max-width: 820px;
+}
+
+/* Floating TOC that scrolls with page */
+#TOC {
+  float: right;
+  width: 240px;
+
+  /* CRITICAL FIXES */
+  padding-left: 12px;     /* prevents first-letter clipping */
+  padding-right: 8px;
+  box-sizing: border-box;
+  overflow: visible;
+
+  margin-left: 2.5em;
+  margin-top: 1em;
+
+  font-size: 0.85rem;
+  line-height: 1.4;
+  word-break: break-word;
+}
